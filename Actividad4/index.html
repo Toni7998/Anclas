@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4: Tablas</title>
+    <style>
+        /* Estilo general para todas las tablas */
+        table {
+            border: solid 1px black;
+            border-collapse: collapse;
+            /* colapsa los bordes */
+        }
+
+        td {
+            border: solid 1px black;
+            text-align: center;
+            padding: 4px;
+            /* opcional, da espacio interno */
+        }
+
+        /* Para ponerlas en línea */
+        .contenedor-tablas {
+            display: flex;
+            gap: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Ejercicio 4: Tablas</h1>
+
+    <!-- Contenedor para poner las dos tablas en línea -->
+    <div class="contenedor-tablas">
+
+        <!-- Primera tabla (Apartado A) -->
+        <table>
+            <tr>
+                <td colspan="3"><strong>Ejercicios de tablas</strong></td>
+            </tr>
+
+            <tr>
+                <td>A</td>
+                <td>B</td>
+                <td>C</td>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+
+            <tr>
+                <td colspan="3">Apartado A</td>
+            </tr>
+
+        </table>
+
+        <!-- Segunda tabla (Apartado B) -->
+        <table border="1" style="border-collapse:collapse; text-align:center;">
+
+            <tr>
+                <td colspan="3"><strong>Ejercicios de tablas</strong></td>
+            </tr>
+
+            <tr>
+                <td>A</td>
+                <td>B</td>
+                <td>C</td>
+            </tr>
+
+            <!-- Fila 1 -->
+            <tr>
+                <td>1</td>
+                <td colspan="2">2</td>
+            </tr>
+
+            <!-- Fila 2: la celda de la izquierda abarca dos filas -->
+            <tr>
+                <td rowspan="2">4</td>
+                <td>5</td>
+                <td>6</td>
+            </tr>
+
+            <!-- Fila 3: solo ponemos dos celdas porque la primera la ocupa rowspan -->
+            <tr>
+                <td>8</td>
+                <td>9</td>
+            </tr>
+
+            <tr>
+                <td colspan="3">Apartado B</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+
+</html>
