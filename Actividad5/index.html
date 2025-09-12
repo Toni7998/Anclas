@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Regexp phone validator</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+    <h2>Validación de teléfono mediante a expresiones regulares:</h2>
+
+    <form id="formTelefono">
+        <input type="text" name="telefono" placeholder="Introduce 9 dígitos de tu teléfono" pattern="^[0-9]{9}$"
+            title="Introduce un número de teléfono válido de 9 dígitos" required>
+        <br><br>
+        <input type="submit" value="Enviar">
+    </form>
+
+    <script>
+
+        //  Usamos JS para verificar el uso de sweetAlert2 solamente para que se vea mejor visualmente
+        document.getElementById('formTelefono').addEventListener('submit', function (e) {
+
+            // Evitamos que el formulario se envíe realmente
+            e.preventDefault();
+
+            // Si el formulario es válido según HTML5:
+            if (this.checkValidity()) {
+                Swal.fire({
+                    icon: 'success',
+                    title: '¡Formulario enviado!',
+                    text: 'El número de teléfono es válido y se ha enviado correctamente'
+                });
+                this.reset(); // Opcional: limpiar el formulario
+
+            } else {
+
+                // Si no es válido, dejamos que HTML5 muestre el error nativo
+                this.reportValidity();
+            }
+        });
+    </script>
+</body>
+
+</html>
